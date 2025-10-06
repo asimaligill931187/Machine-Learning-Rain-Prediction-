@@ -64,5 +64,12 @@ To deploy this project run
 ```bash
   npm run deploy
 ```
+<img width="621" height="610" alt="output" src="https://github.com/user-attachments/assets/192364aa-de15-4463-9b8b-8754b9360dbb" />
+<img width="621" height="610" alt="output" src="https://github.com/user-attachments/assets/7d183564-c484-40e6-9ced-e531601da4a2" />
+<img width="720" height="720" alt="Rainfall Predictions" src="https://github.com/user-attachments/assets/7be6c7f0-19d9-42a9-bb8d-ff9518c0d3f7" />
+<img width="427" height="251" alt="image" src="https://github.com/user-attachments/assets/768e4f4a-6aa4-4f2a-bea5-8cab7d8c9349" />
+
+
+
 
 
